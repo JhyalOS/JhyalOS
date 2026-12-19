@@ -2,7 +2,7 @@
 
 **A NAS your family can use.** JhyalOS turns a PC or a Raspberry Pi into a home server for photos, films and documents, run from a desktop in your browser, in plain words.
 
-This repository holds the downloads. **[Get the latest release](https://github.com/JhyalOS/JhyalOS/releases/latest)**, then follow the [install guide](https://jhyalos.github.io/help/install.html).
+This repository holds the downloads. **[Get the latest release](https://github.com/JhyalOS/JhyalOS/releases)**, then follow the [install guide](https://jhyalos.github.io/help/install.html).
 
 | Download | For |
 |---|---|
