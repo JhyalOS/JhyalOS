@@ -25,7 +25,7 @@ You run it from a desktop in your browser, in plain words, with no command line 
 - **Tells you when something is wrong**, on your phone through the free ntfy app, by email or by webhook, in words that say what to do.
 - **Works away from home** through Tailscale, with no ports opened on your router.
 - **Has room for more.** A Containers window for your own Docker containers and compose files, and virtual machines for Windows or Linux, whose screens open in the browser.
-- **Looks the way you like.** Nine colour themes, light and dark, and a choice of wallpapers.
+- **Looks the way you like.** 28 colour themes, light and dark, and 16 wallpapers, from lattices to mountains at every time of day.
 - **Speaks your language.** English, Nepali, Hindi, Spanish, French, German, Portuguese, Russian, Japanese and Chinese. Each person picks their own.
 
 ## A look around
@@ -48,6 +48,14 @@ Each person picks their own theme, light or dark, and their own wallpaper.
 <tr>
 <td width="50%"><img src="screenshots/activity-dusk-blue.webp" alt="The Activity window in the Dusk blue theme, with graphs for processor, memory and network, and the apps using the most memory"><br><sub><b>Activity</b> · Dusk blue</sub></td>
 <td width="50%"><img src="screenshots/settings-sage.webp" alt="The Settings window in the green-grey Sage theme, with every setting grouped under illustrated tiles"><br><sub><b>Settings</b> · Sage</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="screenshots/appearance-red-dusk.webp" alt="The Appearance window in the dark red Red dusk theme, over red mountains, showing sixteen wallpapers to choose from"><br><sub><b>Appearance</b> · Red dusk, over the red mountains</sub></td>
+<td width="50%"><img src="screenshots/shares-rhododendron.webp" alt="The Shares window in the Laliguras theme over the Rhododendron mountains, listing six shared folders"><br><sub><b>Shares</b> · Laliguras, over Rhododendron</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="screenshots/move-red-dusk.webp" alt="Bring files in, in the Red dusk theme, copying from a USB drive called Holiday"><br><sub><b>Bring files in</b> · Red dusk</sub></td>
+<td width="50%"><img src="screenshots/backup-console-red.webp" alt="The Backup settings in the light Simrik theme, with red buttons and icons"><br><sub><b>Backup</b> · Simrik</sub></td>
 </tr>
 </table>
 
