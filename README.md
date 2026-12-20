@@ -24,18 +24,34 @@ You run it from a desktop in your browser, in plain words, with no command line 
 - **Keeps a copy somewhere else.** Encrypted to Backblaze B2, other S3 storage, or a computer at a friend's house, and folder by folder to another JhyalOS box.
 - **Tells you when something is wrong**, on your phone through the free ntfy app, by email or by webhook, in words that say what to do.
 - **Works away from home** through Tailscale, with no ports opened on your router.
+- **Has room for more.** A Containers window for your own Docker containers and compose files, and virtual machines for Windows or Linux, whose screens open in the browser.
+- **Looks the way you like.** Nine colour themes, light and dark, and a choice of wallpapers.
 - **Speaks your language.** English, Nepali, Hindi, Spanish, French, German, Portuguese, Russian, Japanese and Chinese. Each person picks their own.
+
+## A look around
+
+Each person picks their own theme, light or dark, and their own wallpaper.
 
 <table>
 <tr>
-<td width="50%"><img src="https://jhyalos.github.io/JhyalOS/img/storage.webp" alt="The Storage window: a pool called tank, healthy, with its four drives each marked as working"><br><sub>Storage, in plain words</sub></td>
-<td width="50%"><img src="https://jhyalos.github.io/JhyalOS/img/apps.webp" alt="The Apps window listing six installed apps, all running, each with Open, Stop and Manage"><br><sub>Apps, installed in one click</sub></td>
+<td width="50%"><img src="screenshots/people-blue-night.webp" alt="The People window in the dark Blue night theme: five people with their roles, and the groups family and parents"><br><sub><b>People</b> · Blue night, the theme a new NAS starts with</sub></td>
+<td width="50%"><img src="screenshots/storage-mist.webp" alt="The Storage window in the light Mist theme: a healthy pool called tank with its four drives, each marked as working"><br><sub><b>Storage</b> · Mist</sub></td>
 </tr>
 <tr>
-<td><img src="https://jhyalos.github.io/JhyalOS/img/files.webp" alt="The Files window showing a folder of photos as icons, with details of one picture beside it"><br><sub>Your files, from any browser</sub></td>
-<td><img src="https://jhyalos.github.io/JhyalOS/img/activity.webp" alt="The Activity window with graphs for processor, memory and network, and the apps using the most memory"><br><sub>What the NAS is doing, at a glance</sub></td>
+<td width="50%"><img src="screenshots/files-blue-day.webp" alt="The Files window in the Blue day theme, showing a folder of holiday photos as icons"><br><sub><b>Files</b> · Blue day</sub></td>
+<td width="50%"><img src="screenshots/apps-ink-and-paper.webp" alt="The Apps window in the black-and-white Ink and paper theme, listing six running apps"><br><sub><b>Apps</b> · Ink and paper</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="screenshots/containers-graphite.webp" alt="The Containers window in the dark Graphite theme, listing running containers with their processor and memory use and ports"><br><sub><b>Containers</b> · Graphite</sub></td>
+<td width="50%"><img src="screenshots/vms-slate.webp" alt="The Virtual Machines window in the Slate theme: a running Debian test server, with Open screen and Shut down buttons"><br><sub><b>Virtual Machines</b> · Slate</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="screenshots/activity-dusk-blue.webp" alt="The Activity window in the Dusk blue theme, with graphs for processor, memory and network, and the apps using the most memory"><br><sub><b>Activity</b> · Dusk blue</sub></td>
+<td width="50%"><img src="screenshots/settings-sage.webp" alt="The Settings window in the green-grey Sage theme, with every setting grouped under illustrated tiles"><br><sub><b>Settings</b> · Sage</sub></td>
 </tr>
 </table>
+
+<p align="center"><img src="screenshots/phone-mist.webp" alt="JhyalOS on a phone, in the Mist theme: a grid of app icons under a line saying everything is working" width="280"><br><sub><b>On a phone</b> · the same NAS, laid out for a small screen</sub></p>
 
 ## What you need
 
