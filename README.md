@@ -20,20 +20,20 @@ You run it from a desktop in your browser, in plain words, with no command line 
 
 - **Keeps your files safe.** Drives are joined into a pool that survives one or two failing, every file is checked for damage, and hourly snapshots let you take back a deleted or changed file. Locked snapshots and a ransomware guard stop anything from wiping them.
 - **Shares them with everyone at home.** Folders appear on Windows, Mac and Linux computers, with read, write or no access per person. Anyone can browse, upload and share a link from the web.
-- **Runs apps in one click.** About 75 tested apps, such as Immich for phone photos, Jellyfin and Plex for films, Paperless for documents and Home Assistant. Each gets its own folder, a memory limit, and a copy taken before every update, so a bad update can be undone.
+- **Runs apps in one click.** 77 tested apps, such as Immich for phone photos, Jellyfin and Plex for films, Paperless for documents and Home Assistant. Each gets its own folder, a memory limit, and a copy taken before every update, so a bad update can be undone.
 - **Keeps a copy somewhere else.** Encrypted to Backblaze B2, other S3 storage, or a computer at a friend's house, and folder by folder to another JhyalOS box.
 - **Tells you when something is wrong**, on your phone through the free ntfy app, by email or by webhook, in words that say what to do.
 - **Works away from home** through Tailscale, with no ports opened on your router.
-- **Speaks your language.** English, Nepali, Hindi, Spanish, French, German, Portuguese, Russian, Japanese and Chinese, with Bikram Sambat dates as an option.
+- **Speaks your language.** English, Nepali, Hindi, Spanish, French, German, Portuguese, Russian, Japanese and Chinese. Each person picks their own.
 
 <table>
 <tr>
-<td width="50%"><img src="https://jhyalos.github.io/JhyalOS/help/img/storage.webp" alt="Storage: a pool of three drives, each marked as working"><br><sub>Storage, in plain words</sub></td>
-<td width="50%"><img src="https://jhyalos.github.io/JhyalOS/help/img/apps.webp" alt="Apps: a suggested app above a grid of app cards"><br><sub>Apps, installed in one click</sub></td>
+<td width="50%"><img src="https://jhyalos.github.io/JhyalOS/img/storage.webp" alt="The Storage window: a pool called tank, healthy, with its four drives each marked as working"><br><sub>Storage, in plain words</sub></td>
+<td width="50%"><img src="https://jhyalos.github.io/JhyalOS/img/apps.webp" alt="The Apps window listing six installed apps, all running, each with Open, Stop and Manage"><br><sub>Apps, installed in one click</sub></td>
 </tr>
 <tr>
-<td><img src="https://jhyalos.github.io/JhyalOS/help/img/files.webp" alt="Files: folders and photos in a file browser"><br><sub>Your files, from any browser</sub></td>
-<td><img src="https://jhyalos.github.io/JhyalOS/help/img/backup.webp" alt="Backup settings for copies kept somewhere else"><br><sub>Backups somewhere else</sub></td>
+<td><img src="https://jhyalos.github.io/JhyalOS/img/files.webp" alt="The Files window showing a folder of photos as icons, with details of one picture beside it"><br><sub>Your files, from any browser</sub></td>
+<td><img src="https://jhyalos.github.io/JhyalOS/img/activity.webp" alt="The Activity window with graphs for processor, memory and network, and the apps using the most memory"><br><sub>What the NAS is doing, at a glance</sub></td>
 </tr>
 </table>
 
