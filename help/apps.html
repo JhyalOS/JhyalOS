@@ -38,6 +38,7 @@
 <a href="people.html">People and groups</a>
 <a href="apps.html" aria-current="page">Apps</a>
 <a href="moving.html">Moving in</a>
+<a href="virtual-machines.html">Virtual machines</a>
 <h2>Storage</h2>
 <a href="storage.html">Storage</a>
 <a href="pools.html">Pools that fit your drives</a>
@@ -106,9 +107,9 @@
 <p>For each app found, the NAS says whether the store has it. A store app is tested on JhyalOS, so install it from there. Anything else opens in <b>Add from a compose file</b>, with the old system's app folders (such as <code>/DATA/AppData/...</code> or <code>/mnt/user/appdata/...</code>) turned into folders of the app's own, and each change shown.</p>
 <p>App data is not copied by this. Bring the old app folders in first with <b>Bring files in</b>, then choose that folder when the app asks for one, or copy the files into the app's own folder.</p>
 <h2 id="community-apps"><a class="self" href="#community-apps">Community apps</a></h2>
-<p>Other people keep catalogues of apps for JhyalOS. In Apps, under <b>Discover</b>, press <b>Community apps</b> and give the catalogue's address: an https link to a .tar.gz file with one folder per app, such as a GitHub repository's download link.</p>
+<p>Other people keep catalogues of apps for JhyalOS. In Apps, under <b>Discover</b>, press <b>Community apps</b>. <b>Use the JhyalOS community catalogue</b> fills in the one the project keeps for apps that people send in; for another, give its address: an https link to a .tar.gz file with one folder per app, such as a GitHub repository's download link.</p>
 <ul><li>The NAS checks each app the same way as the store's: what it asks for, its folders, its rights, its logo. An app that does not pass is left out, and the dialog says why.</li><li>The apps appear in the store marked <b>Community, not tested by us</b>. Installing one asks you to tick that you know.</li><li>Once installed, a community app gets everything a store app gets: updates with a snapshot first, going back, and a place in backups.</li><li>The catalogue is fetched again once a day. <b>Stop using it</b> takes its apps out of the store; ones already installed stay.</li></ul>
-<p>To write an app for a community catalogue, see <code>apps/README.md</code>.</p>
+<p>To send in an app, see the community catalogue's page, github.com/JhyalOS/community-apps.</p>
 <h2 id="your-own-apps"><a class="self" href="#your-own-apps">Your own apps</a></h2>
 <p>If you know Docker, <b>Add from a compose file</b> takes your own. It is checked first, and you see what it would be allowed to do.</p>
 <h2 id="containers"><a class="self" href="#containers">Containers</a></h2>

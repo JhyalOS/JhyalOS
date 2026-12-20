@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtual machines · JhyalOS ガイド</title>
+<meta name="description" content="A virtual machine is a whole other computer inside the NAS, with its own system, disk and network address. It is good for things that are not an app: Windows software, a test server, or trying a Linux system without a spare computer.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href="../virtual-machines.html" lang="en" hreflang="en">English</a>
+<a href="../de/virtual-machines.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/virtual-machines.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/virtual-machines.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/virtual-machines.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/virtual-machines.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/virtual-machines.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/virtual-machines.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/virtual-machines.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/virtual-machines.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./">JhyalOS ガイド</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html">ブラウザーでファイルを使う</a>
+<a href="people.html">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<a href="virtual-machines.html" aria-current="page">Virtual machines</a>
+<h2>ストレージ</h2>
+<a href="storage.html">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html">安全に使う</a>
+<a href="alerts.html">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS ガイド</a> <span aria-hidden="true">›</span> 毎日の使い方</p>
+<div class="note"><p>このページはまだ翻訳されていません。</p></div>
+<h1 id="virtual-machines">Virtual machines</h1>
+<p class="lead">A virtual machine is a whole other computer inside the NAS, with its own system, disk and network address. It is good for things that are not an app: Windows software, a test server, or trying a Linux system without a spare computer.</p>
+<p>Open <b>Virtual Machines</b> from the launcher in the dock, or search for it. Only administrators can.</p>
+<div class="note note"><b>知っておくと便利</b><p>Virtual machines need a processor that can run them (Intel VT-x or AMD-V, which most from the last ten years have) and at least 8 GB of memory. If the window says the processor cannot, look in the computer's firmware settings for VT-x, AMD-V or SVM and switch it on. A NAS with an ARM processor runs systems made for ARM only, so not Windows.</p></div>
+<h2 id="make-one"><a class="self" href="#make-one">Make one</a></h2>
+<ol><li>Press <b>New virtual machine</b>.</li><li>Choose what it should run. <b>Debian</b> and <b>Ubuntu Server</b> are downloaded for you. For <b>Windows</b> or anything else, put the installer file (it ends in <code>.iso</code>) in a shared folder first.</li><li>Choose how much of the NAS it may use: processor cores, memory and disk, and the pool its disk is kept on. The disk takes room on the pool only as the machine fills it.</li><li>Give it a name, and choose whether it starts whenever the NAS starts.</li><li>Press <b>Create virtual machine</b>. A downloaded installer is checked against the checksum its makers publish before it is used; the list shows how far the download is.</li><li>Press <b>Start</b>, then <b>Open screen</b>, and install the system as you would on a computer.</li></ol>
+<div class="note tip"><b>ヒント</b><p>After installing, take the installer out in the machine's <b>Settings</b>, so that it starts from its own disk.</p></div>
+<h2 id="use-it"><a class="self" href="#use-it">Use it</a></h2>
+<p><b>Open screen</b> shows the machine's screen in the browser. Click it to type: the keyboard and mouse go to the machine while the screen has the focus. <b>Ctrl+Alt+Del</b> sends those keys, which the browser would otherwise keep.</p>
+<p>Each machine gets its own address on your home network, from your router, like any other computer. Reach it from your other devices at that address.</p>
+<div class="note note"><b>知っておくと便利</b><p>The NAS itself cannot reach its own virtual machines over the network, and they cannot reach the NAS. Other computers at home can reach both. To give a machine files from the NAS, use a shared folder from another computer, or copy them in over the network.</p></div>
+<h2 id="shut-down-change-or-delete"><a class="self" href="#shut-down-change-or-delete">Shut down, change or delete</a></h2>
+<ul><li><b>Shut down</b> asks the system inside to shut down, as the power button of a computer does. A system that does not answer is switched off after two minutes.</li><li>In <b>Settings</b>: <b>Restart</b>, <b>Force off</b> (as pulling the plug: anything unsaved inside is lost), the installer in its drive, and whether it starts with the NAS. Memory and cores can change while it is off.</li><li><b>Delete</b> takes the machine and its disk away, with everything on it.</li></ul>
+<p>The memory panel shows how much memory running machines take. Memory given to a machine is not there for the NAS and its apps while it runs, so leave some free.</p>
+<h2 id="snapshots-and-backups"><a class="self" href="#snapshots-and-backups">Snapshots and backups</a></h2>
+<p>Each machine is kept on its pool under <code>jhyal-vms</code>, with its disk, so its pool's snapshots and backups include it. For a copy you can trust, shut the machine down first: a snapshot of a running machine is like a computer that lost power at that moment.</p>
+<div class="note warn"><b>注意</b><p>Windows needs a licence of its own. JhyalOS gives Windows a TPM and Secure Boot, as Windows 11 asks for.</p></div>
+<footer>
+<div class="turn"><a class="prev" href="moving.html"><small>前へ</small>取り込み</a><a class="next" href="storage.html"><small>次へ</small>ストレージ</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="このページの内容"><b>このページの内容</b>
+<a href="#make-one">Make one</a>
+<a href="#use-it">Use it</a>
+<a href="#shut-down-change-or-delete">Shut down, change or delete</a>
+<a href="#snapshots-and-backups">Snapshots and backups</a></aside>
+</body>
+</html>
