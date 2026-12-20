@@ -79,11 +79,12 @@ Then open the NAS in a browser and the setup asks a few questions. The **[guide]
 ## Help and feedback
 
 - **Something went wrong, or you have an idea:** [open an issue](https://github.com/JhyalOS/JhyalOS/issues/new/choose).
+- **An app you want that is not in the store:** add it to the [community catalogue](https://github.com/JhyalOS/community-apps) with a pull request, or ask for it there.
 - **Tried it on real hardware?** A [hardware report](https://github.com/JhyalOS/JhyalOS/issues/new?template=hardware.yml) helps most of all, whether it worked or not.
 - **Found a security problem:** [report it privately](https://github.com/JhyalOS/JhyalOS/security/advisories/new), not in an issue.
 
 ## Licence
 
-JhyalOS is free. Its source code will be published under the [GNU General Public License, version 3](https://www.gnu.org/licenses/gpl-3.0.html), with version 1.0. It comes with no warranty.
+JhyalOS is made by Anup Khanal. It is free. Its source code will be published under the [GNU General Public License, version 3](https://www.gnu.org/licenses/gpl-3.0.html), with version 1.0. It comes with no warranty.
 
 <div align="center"><sub><i>Jhyal (झ्याल) is Nepali for window.</i></sub></div>
