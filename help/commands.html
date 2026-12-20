@@ -68,6 +68,12 @@ jhyal -h</code></pre>
 <p><code>jhyal -h</code> lists every command, and <code>jhyal COMMAND -h</code> explains one.</p>
 <p>From another computer, add the address: <code>jhyal -url http://attic.local login NAME</code>. It remembers the address and the sign-in.</p>
 <p>Add <code>-json</code> to get an answer that other programs can read.</p>
+<h2 id="the-terminal"><a class="self" href="#the-terminal">The Terminal</a></h2>
+<p>The <b>Terminal</b> is a command line on the NAS, as root, in the browser. It is for the owner only, and it is off until it is turned on at the NAS itself:</p>
+<ol><li>On a screen and keyboard plugged into the NAS, or over SSH with <code>sudo jhyal console</code>, choose <b>Let the owner use the Terminal in the browser</b>, and type <code>yes</code>.</li><li>On the desktop, open the launcher in the dock and choose <b>Terminal</b>.</li><li>Enter your password again, and press <b>Open the Terminal</b>.</li></ol>
+<div class="note warn"><b>Careful</b><p>As root, a command can change or delete anything on the NAS, your files included, and no snapshot is taken first. Copy commands from a page only if you trust the page.</p></div>
+<ul><li>It closes when you sign out, and after 15 minutes without typing.</li><li>Each time it is opened, the <b>Activity</b> log says so, and when.</li><li>To turn it off, press <b>Turn off</b> in <b>Settings</b>, <b>Security</b>, or use the same menu. A Terminal that is open closes within a minute. Only the menu can turn it on again.</li></ul>
+<div class="note tip"><b>Tip</b><p>It is good for everyday commands such as <code>zpool status</code>, <code>df -h</code> or <code>journalctl</code>. Programs that draw the whole screen, such as <code>vim</code> or <code>top</code>, are better used over SSH.</p></div>
 <h2 id="where-things-are"><a class="self" href="#where-things-are">Where things are</a></h2>
 <div class="scroll"><table><thead><tr><th>Place</th><th>What</th></tr></thead><tbody><tr><td><code>/mnt/pools</code></td><td>your pools and files</td></tr><tr><td><code>/var/lib/jhyal</code></td><td>people, shares, apps and other settings</td></tr><tr><td><code>/etc/jhyal</code></td><td>certificates, names, the network, and how encrypted folders unlock</td></tr><tr><td><code>.jhyal</code> on each pool</td><td>locked copies of the settings</td></tr></tbody></table></div>
 <p>Look at what JhyalOS is doing with <code>journalctl -u jhyald -u jhyal-agent</code>.</p>
@@ -78,6 +84,9 @@ jhyal -h</code></pre>
 <p class="tell">Something unclear or wrong on this page? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Tell us</a></p>
 </footer>
 </main>
-
+<aside class="toc" aria-label="On this page"><b>On this page</b>
+<a href="#the-terminal">The Terminal</a>
+<a href="#where-things-are">Where things are</a>
+<a href="#for-your-own-programs">For your own programs</a></aside>
 </body>
 </html>

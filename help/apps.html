@@ -111,6 +111,11 @@
 <p>To write an app for a community catalogue, see <code>apps/README.md</code>.</p>
 <h2 id="your-own-apps"><a class="self" href="#your-own-apps">Your own apps</a></h2>
 <p>If you know Docker, <b>Add from a compose file</b> takes your own. It is checked first, and you see what it would be allowed to do.</p>
+<h2 id="containers"><a class="self" href="#containers">Containers</a></h2>
+<p>For people who know Docker. <b>Containers</b> shows every container on the NAS, the store's apps and your own, with how much processor and memory each uses and its ports. Open it from the launcher in the dock, or search for it.</p>
+<ul><li><b>Containers</b> lists them all. Your own can be started, stopped, restarted and, once stopped, removed. <b>Logs</b> shows what a container wrote.</li><li><b>Stacks</b> groups the containers started together from one compose file. Each app from the store is one stack.</li><li><b>Images</b> lists what containers are made from, and how much room they take. An image nothing uses can be removed.</li></ul>
+<div class="note note"><b>Good to know</b><p>A store app's containers are looked after in <b>Apps</b>, so they are only shown here. Starting or stopping one by hand would undo what Apps does for it.</p></div>
+<div class="note note"><b>Good to know</b><p>An image an app needs to go back to its earlier version is marked <b>Kept for an app</b>, and stays until that app no longer needs it.</p></div>
 <footer>
 <div class="turn"><a class="prev" href="people.html"><small>Before this</small>People and groups</a><a class="next" href="moving.html"><small>Next</small>Moving in</a></div>
 <p class="tell">Something unclear or wrong on this page? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Tell us</a></p>
@@ -130,6 +135,7 @@
 <a href="#sending-an-app-through-a-vpn">Sending an app through a VPN</a>
 <a href="#apps-from-another-nas">Apps from another NAS</a>
 <a href="#community-apps">Community apps</a>
-<a href="#your-own-apps">Your own apps</a></aside>
+<a href="#your-own-apps">Your own apps</a>
+<a href="#containers">Containers</a></aside>
 </body>
 </html>
